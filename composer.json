@@ -1,0 +1,39 @@
+{
+    "name": "lead788/apick-api",
+    "description": "APICK API client for PHP: Korean business lookup, ID verification, OCR, web page to Markdown, parcel tracking, registry and more. 에이픽 RESTful API 클라이언트.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["apick", "korea", "korean-api", "api-client", "rest", "ocr", "kyc", "markdown", "web-scraping", "firecrawl-alternative", "jina-alternative", "mcp"],
+    "homepage": "https://apick.app/dev_guide",
+    "support": {
+        "issues": "https://github.com/lead788/apick-php/issues",
+        "source": "https://github.com/lead788/apick-php"
+    },
+    "require": {
+        "php": ">=8.0",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "suggest": {
+        "ext-curl": "Faster HTTP transport; the client falls back to PHP streams without it."
+    },
+    "autoload": {
+        "psr-4": {
+            "Apick\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Apick\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
