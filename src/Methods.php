@@ -963,12 +963,6 @@ trait Methods
 		return $this->call('requestResidentRegistrationCho', $params, $options);
 	}
 
-	/** POST /rest/req_gov24_bundle */
-	public function requestGov24Bundle(array $params = [], array $options = []): Result
-	{
-		return $this->call('requestGov24Bundle', $params, $options);
-	}
-
 	/** POST /rest/req_vehicle_register_doc */
 	public function requestVehicleRegisterDoc(array $params = [], array $options = []): Result
 	{
@@ -979,18 +973,6 @@ trait Methods
 	public function requestNpsBundle(array $params = [], array $options = []): Result
 	{
 		return $this->call('requestNpsBundle', $params, $options);
-	}
-
-	/** POST /rest/req_hometax_bundle */
-	public function requestHometaxBundle(array $params = [], array $options = []): Result
-	{
-		return $this->call('requestHometaxBundle', $params, $options);
-	}
-
-	/** POST /rest/req_hometax_biz_bundle */
-	public function requestHometaxBizBundle(array $params = [], array $options = []): Result
-	{
-		return $this->call('requestHometaxBizBundle', $params, $options);
 	}
 
 	/** POST /rest/req_efine_license_info */

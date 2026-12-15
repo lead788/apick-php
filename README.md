@@ -3,9 +3,9 @@
 [![ci](https://github.com/lead788/apick-php/actions/workflows/ci.yml/badge.svg)](https://github.com/lead788/apick-php/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-사업자 정보 조회, 신분증 진위확인, OCR, 웹페이지→Markdown 변환, 택배 조회, 등기 발급 등 **에이픽 RESTful API 220여 개**를 인증키만 넣어 호출하는 PHP 클라이언트입니다. 외부 패키지 없이(`ext-json`만) 동작하고, `ext-curl`이 있으면 curl, 없으면 PHP 스트림으로 요청합니다.
+사업자 정보 조회, 신분증 진위확인, OCR, 웹페이지→Markdown 변환, 택배 조회, 등기 발급 등 **에이픽 RESTful API 217개**를 인증키만 넣어 호출하는 PHP 클라이언트입니다. 외부 패키지 없이(`ext-json`만) 동작하고, `ext-curl`이 있으면 curl, 없으면 PHP 스트림으로 요청합니다.
 
-A dependency-free PHP client for the **220+ APICK REST services** (Korean business lookup, ID verification, OCR, web page to Markdown, parcel tracking, registry documents and more). You only need an API key.
+A dependency-free PHP client for the **217 APICK REST services** (Korean business lookup, ID verification, OCR, web page to Markdown, parcel tracking, registry documents and more). You only need an API key.
 
 - 인증키 발급 / Get a key: <https://apick.app>
 - 개발가이드 / API docs: <https://apick.app/dev_guide>

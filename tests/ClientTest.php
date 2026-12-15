@@ -197,7 +197,7 @@ final class ClientTest extends TestCase
         $client = $this->client(self::json(['data' => []]));
         $this->expectException(\InvalidArgumentException::class);
         try {
-            $this->assertGreaterThanOrEqual(200, count(Services::TABLE));
+            $this->assertSame(217, count(Services::TABLE));
             $client->call('doesNotExist');
         } finally {
             $this->assertSame([], $this->seen);
