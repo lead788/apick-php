@@ -12,7 +12,7 @@ final class Client
 {
     use Methods;
 
-    public const VERSION = '1.0.0';
+    public const VERSION = '1.0.1';
     public const DEFAULT_BASE_URL = 'https://apick.app';
 
     private string $apiKey;
